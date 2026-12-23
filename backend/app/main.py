@@ -8,6 +8,8 @@ from app.routers import profile
 from app.routers import income
 from app.routers import expense
 from app.routers import loan
+from app.routers import risk
+from app.routers import simulator
 
 
 
@@ -18,6 +20,8 @@ app.include_router(profile.router)
 app.include_router(income.router)
 app.include_router(expense.router)
 app.include_router(loan.router)
+app.include_router(risk.router)
+app.include_router(simulator.router)
 
 
 

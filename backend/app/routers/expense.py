@@ -13,8 +13,8 @@ from app.schemas.expense import (
 )
 
 router = APIRouter(
-    prefix="/expense",
-    tags=["Expense"],
+    prefix="/expenses",
+    tags=["Expenses"],
 )
 
 
