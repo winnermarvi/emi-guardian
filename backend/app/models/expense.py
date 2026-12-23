@@ -1,0 +1,30 @@
+
+from sqlalchemy import Column, Integer, String, ForeignKey, Date, Numeric
+from sqlalchemy.orm import relationship
+
+from app.database import Base
+
+
+class ExpenseEntry(Base):
+    __tablename__ = "expense_entries"
+
+    id = Column(Integer, primary_key=True, index=True)
+
+    user_id = Column(
+        Integer,
+        ForeignKey("users.id", ondelete="CASCADE"),
+        nullable=False,
+        index=True
+    )
+
+    description = Column(String(255), nullable=False)
+    amount = Column(Numeric(12, 2), nullable=False)
+    expense_date = Column(Date, nullable=False)
+
+    frequency = Column(
+        String(20),
+        nullable=False,
+        default="one_time"
+    )
+
+    user = relationship("User", back_populates="expenses")

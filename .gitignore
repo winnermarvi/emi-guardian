@@ -1,21 +1,7 @@
-# Environment & secrets
-.env
-.env.*
-*.pem
-
-# Python
+venv/
 __pycache__/
 *.py[cod]
-.venv/
-venv/
-
-# Node.js
-node_modules/
-dist/
-build/
-
-# OS & editor files
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
+.env
+.pytest_cache/
+.mypy_cache/
+.streamlit/secrets.toml
