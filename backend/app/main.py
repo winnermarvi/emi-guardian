@@ -1,9 +1,12 @@
 
 from fastapi import FastAPI
 from sqlalchemy import text
+
 from app.database import engine
+from app.routers import auth
 
 app = FastAPI(title="EMI Guardian API")
+app.include_router(auth.router)
 
 
 @app.get("/")
