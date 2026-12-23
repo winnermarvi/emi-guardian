@@ -106,3 +106,12 @@ def test_me_with_expired_token(client):
     )
 
     assert response.status_code == 401
+
+
+def test_me_with_malformed_token(client):
+    response = client.get(
+        "/auth/me",
+        headers={"Authorization": "Bearer invalid.token.value"}
+    )
+
+    assert response.status_code == 401
