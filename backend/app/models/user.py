@@ -24,6 +24,6 @@ class User(Base):
     )
 
     incomes = relationship("IncomeEntry", back_populates="user", cascade="all, delete-orphan")
-    expenses = relationship("ExpenseEntry", back_populates="user", cascade="all, delete-orphan")
+    expenses = relationship("ExpenseEntry", back_populates="user", cascade="all, delete-orphan", passive_deletes=True)
     loans = relationship("Loan", back_populates="user", cascade="all, delete-orphan")
     risk_assessments = relationship("RiskAssessment", back_populates="user", cascade="all, delete-orphan")

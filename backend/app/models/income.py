@@ -1,30 +1,37 @@
 
-from sqlalchemy import Column, Integer, ForeignKey, Date, DateTime, Numeric
+from sqlalchemy import (
+    Column, Integer, String, ForeignKey, Date, Numeric,
+    CheckConstraint
+)
 from sqlalchemy.orm import relationship
-from sqlalchemy.sql import func
 
 from app.database import Base
 
 
-class FinancialProfile(Base):
-    __tablename__ = "financial_profiles"
+class IncomeEntry(Base):
+    __tablename__ = "income_entries"
+
+    __table_args__ = (
+        CheckConstraint("amount > 0", name="ck_income_amount_positive"),
+        CheckConstraint(
+            "status IN ('expected', 'received', 'cancelled')",
+            name="ck_income_status"
+        ),
+    )
 
     id = Column(Integer, primary_key=True, index=True)
 
     user_id = Column(
         Integer,
         ForeignKey("users.id", ondelete="CASCADE"),
-        unique=True,
-        nullable=False
+        nullable=False,
+        index=True
     )
 
-    current_balance = Column(Numeric(12, 2), nullable=False, default=0.00)
-    balance_as_of = Column(Date, nullable=False)
-    updated_at = Column(
-        DateTime,
-        server_default=func.now(),
-        onupdate=func.now(),
-        nullable=False
-    )
+    source = Column(String(150), nullable=False)
+    amount = Column(Numeric(12, 2), nullable=False)
+    expected_date = Column(Date, nullable=False)
 
-    user = relationship("User", back_populates="financial_profile")
+    status = Column(String(20), nullable=False, default="expected")
+
+    user = relationship("User", back_populates="incomes")

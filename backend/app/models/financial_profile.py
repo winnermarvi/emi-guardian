@@ -20,6 +20,7 @@ class FinancialProfile(Base):
 
     current_balance = Column(Numeric(12, 2), nullable=False, default=0.00)
     balance_as_of = Column(Date, nullable=False)
+
     updated_at = Column(
         DateTime,
         server_default=func.now(),
