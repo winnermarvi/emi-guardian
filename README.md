@@ -2,13 +2,8 @@
 
 **A cash-flow-based early warning system for preventing missed EMI payments.**
 
-EMI Guardian helps users understand whether their upcoming income and expenses can support their loan repayments. It projects future cash balances, identifies potential shortfalls, explains financial risks, and suggests preventive actions.
-
-## Problem Statement
-
-People with irregular income, particularly freelancers and gig workers, may struggle to manage loan repayments because income and expenses do not always arrive at predictable times.
-
-Traditional credit monitoring often focuses on past repayment behaviour. EMI Guardian takes a different approach by analysing projected cash flow to identify potential repayment difficulties before they happen.
+Assignment: "Create a solution that helps users improve their credit score."
+The solution approaches this problem through proactive cash-flow management. Instead of attempting to predict or manipulate credit scores, EMI Guardian helps users identify potential EMI payment shortfalls in advance, understand upcoming financial obligations, and take preventive action to reduce the risk of missed payments.
 
 ## Key Features
 
@@ -265,14 +260,15 @@ Financial endpoints require authentication.
 - More flexible income and expense forecasting.
 - Interactive daily cash-flow visualizations.
 - Improved handling of uncertain income and financial commitments.
-- Deployment and production configuration.
+- better UI
 
 ## Author
 
 **Winner Marvi**
 
-- GitHub: [winnermarvi](https://github.com/winnermarvi)
+- Resume: [winnermarvi](https://winnermarvi.github.io/resume/Winner_Marvi_Resume.pdf)
 - LinkedIn: [linkedin.com/in/winnermarvi](https://linkedin.com/in/winnermarvi)
+- Portfolio: [winnermarvi-potfolio](https://winnermarvi-portfolio.onrender.com)
 
 ---
 
