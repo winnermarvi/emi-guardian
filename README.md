@@ -3,6 +3,7 @@
 **A cash-flow-based early warning system for preventing missed EMI payments.**
 
 Assignment: "Create a solution that helps users improve their credit score."
+
 The solution approaches this problem through proactive cash-flow management. Instead of attempting to predict or manipulate credit scores, EMI Guardian helps users identify potential EMI payment shortfalls in advance, understand upcoming financial obligations, and take preventive action to reduce the risk of missed payments.
 
 ## Key Features
