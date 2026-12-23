@@ -2,15 +2,29 @@
 
 **A cash-flow-based early warning system for preventing missed EMI payments.**
 
-Assignment: "Create a solution that helps users improve their credit score."
+Problem Statement: Create a solution that helps users improve their credit score.
 
-The solution approaches this problem through proactive cash-flow management. Instead of attempting to predict or manipulate credit scores, EMI Guardian helps users identify potential EMI payment shortfalls in advance, understand upcoming financial obligations, and take preventive action to reduce the risk of missed payments.
+Credit scores are affected by repayment behaviour and missed EMI payments can negatively impact a person's credit history. People with irregular income may struggle to plan their finances around fixed repayment dates.
+
+EMI Guardian addresses this problem through proactive financial planning:
+
+1. Track Financial Obligations: Users record their income, expenses, current balance and active EMIs in one place.
+
+2. Predict Cash Shortfalls: The system projects upcoming cash flow over 30 days to identify dates when users may not have enough money for their obligations.
+
+3. Identify Repayment Risks: It classifies financial risk as LOW, MEDIUM or HIGH and explains which upcoming obligation may cause a shortfall.
+
+4. Preventive Actions: Users receive suggestions to manage upcoming payments and reduce the likelihood of missed EMIs.
+
+5. Compare Loan Costs: The loan simulator helps users understand how different interest rates affect their EMI and total interest repayment.
+
+The core idea: Instead of trying to calculate or manipulate a credit score, EMI Guardian focuses on helping users build consistent repayment habits and avoid preventable missed payments, which can support healthier credit history over time.
 
 ## Key Features
 
 - **User Authentication:** Secure registration and login using JWT authentication and Argon2 password hashing.
 - **Financial Profile:** Maintain current balance and its reference date.
-- **Income Management:** Track expected, received, and cancelled income.
+- **Income Management:** Track expected, received and cancelled income.
 - **Expense Management:** Record one-time, weekly, and monthly expenses.
 - **Loan Management:** Add, update, track, and manage active and closed loans.
 - **Cash Flow Risk Analysis:** Project daily balances over a 30-day period.
