@@ -4,9 +4,21 @@ from sqlalchemy import text
 
 from app.database import engine
 from app.routers import auth
+from app.routers import profile
+from app.routers import income
+from app.routers import expense
+from app.routers import loan
+
+
+
 
 app = FastAPI(title="EMI Guardian API")
 app.include_router(auth.router)
+app.include_router(profile.router)
+app.include_router(income.router)
+app.include_router(expense.router)
+app.include_router(loan.router)
+
 
 
 @app.get("/")
